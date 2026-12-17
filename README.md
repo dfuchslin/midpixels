@@ -1490,7 +1490,7 @@ Using a customized test harness (IBUS USB adapter, custom code), I sent all poss
 ## Building the font
 
 Prerequisites:
-* nodejs 18+
+* nodejs 26+
 
 ```bash
 npm install
